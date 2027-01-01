@@ -26,7 +26,7 @@
     {
       "binding": "DB",
       "database_name": "xqc-3d-arcade-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "0853e566-82f4-403a-8936-186a6660b77d",
       "migrations_dir": "migrations"
     }
   ]
